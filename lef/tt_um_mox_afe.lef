@@ -424,4 +424,29 @@ MACRO tt_um_mox_afe
     END
     PORT
       LAYER Metal4 ;
-     
+        RECT 232.600 5.000 234.600 320.360 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 320.000 5.000 322.000 320.360 ;
+    END
+  END VDPWR
+  PIN VGND
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER Metal4 ;
+        RECT 110.500 5.000 112.500 320.360 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 237.200 5.000 239.200 320.360 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 324.000 5.000 326.000 320.360 ;
+    END
+  END VGND
+END tt_um_mox_afe
+END LIBRARY
+
